@@ -1,0 +1,21 @@
+{
+  "source_path": "C:/Users/rabbu/OneDrive/Desktop/Projects/AI-CodeReview/design.md",
+  "type": "SPEC",
+  "confidence": "medium",
+  "manifest_override": false,
+  "title": "Design Document (Editable Specification)",
+  "summary": "Specifies LLM providers, Pydantic Finding schema, filtering thresholds, bot comment formats, SQLite tables, and dashboard layout.",
+  "scope": [
+    "Google Gemini",
+    "FastAPI BackgroundTasks",
+    "Finding schema",
+    "filtering thresholds",
+    "PR comments",
+    "SQLite storage",
+    "dashboard"
+  ],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null,
+  "notes": "Filename is design.md without frontmatter, but content defines technical specifications: Pydantic schema, SQLite tables, thresholds, comment formats, and dashboard endpoint."
+}

@@ -1,0 +1,37 @@
+{
+  "source_path": "C:/Users/rabbu/OneDrive/Desktop/Projects/AI-CodeReview/phases.md",
+  "type": "DOC",
+  "confidence": "medium",
+  "manifest_override": false,
+  "title": "Build Roadmap & Phases (8 Weeks)",
+  "summary": "Eight-week build roadmap and task checklist for an AI PR code-review bot covering GitHub webhooks, LLM review, evals, retrieval, static analysis, safety, deployment, and presentation.",
+  "scope": [
+    "GitHub App webhooks",
+    "LLM PR review",
+    "evaluation suite",
+    "code retrieval",
+    "static analysis",
+    "prompt-injection defense",
+    "deployment",
+    "SQLite dashboard"
+  ],
+  "cross_refs": [
+    "app/main.py",
+    "app/github.py",
+    "app/diff.py",
+    "app/review.py",
+    "evals/cases/",
+    "evals/run.py",
+    "app/retrieval.py",
+    "app/static.py",
+    "app/filters.py",
+    "tests/",
+    "Dockerfile",
+    ".github/workflows/ci.yml",
+    "app/db.py",
+    "README.md"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": "8-week build roadmap and task checklist with 'Done when' criteria; no formal ADR/PRD/SPEC structure, classified as DOC."
+}

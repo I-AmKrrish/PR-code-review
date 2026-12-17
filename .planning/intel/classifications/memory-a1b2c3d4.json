@@ -1,0 +1,30 @@
+{
+  "source_path": "C:\\Users\\rabbu\\OneDrive\\Desktop\\Projects\\AI-CodeReview\\memory.md",
+  "type": "DOC",
+  "confidence": "medium",
+  "manifest_override": false,
+  "title": "Project Memory & Task Update Log",
+  "summary": "Tracks task progress, weekly milestones, evaluation scores, and experiment results for the AI-CodeReview V1 project.",
+  "scope": [
+    "AI-CodeReview",
+    "review-bot",
+    "evals",
+    "FastAPI",
+    "GitHub App",
+    "Chroma",
+    "SQLite",
+    "Ruff",
+    "Bandit"
+  ],
+  "cross_refs": [
+    "prd.md",
+    "architecture.md",
+    "rules.md",
+    "phases.md",
+    "design.md",
+    "review-bot/README.md"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": "No frontmatter type field; content consists of project status, evaluation scoreboard, weekly task updates, and experiment log."
+}

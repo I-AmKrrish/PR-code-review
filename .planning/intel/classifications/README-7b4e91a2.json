@@ -1,0 +1,27 @@
+{
+  "source_path": "C:/Users/rabbu/OneDrive/Desktop/Projects/AI-CodeReview/review-bot/README.md",
+  "type": "DOC",
+  "confidence": "high",
+  "manifest_override": false,
+  "title": "AI Code Review Assistant (review-bot)",
+  "summary": "Documentation and setup guide for review-bot, an automated GitHub App that reviews Python pull requests using Ruff, Bandit, AST/Chroma retrieval, and Gemini.",
+  "scope": [
+    "review-bot",
+    "GitHub App",
+    "FastAPI webhook",
+    "Ruff",
+    "Bandit",
+    "Chroma",
+    "Gemini",
+    "SQLite dashboard",
+    "evals"
+  ],
+  "cross_refs": [
+    ".env.example",
+    "evals/cases/dev/",
+    "evals/cases/held_out/"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": ""
+}

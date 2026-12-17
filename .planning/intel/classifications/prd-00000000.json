@@ -1,0 +1,21 @@
+{
+  "source_path": "C:/Users/rabbu/OneDrive/Desktop/Projects/AI-CodeReview/prd.md",
+  "type": "PRD",
+  "confidence": "high",
+  "manifest_override": false,
+  "title": "Product Requirements Document (PRD): AI Code Review Assistant",
+  "summary": "V1 PRD for an automated GitHub App bot that reviews Python PRs for bugs, security issues, and missing tests.",
+  "scope": [
+    "AI Code Review Assistant",
+    "GitHub App bot",
+    "Python 3.11+ pull request review",
+    "Ruff",
+    "Bandit",
+    "Chroma",
+    "SQLite",
+    "evals/run.py"
+  ],
+  "cross_refs": [],
+  "locked": false,
+  "precedence": null
+}

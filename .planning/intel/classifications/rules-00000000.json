@@ -1,0 +1,23 @@
+{
+  "source_path": "C:\\Users\\rabbu\\OneDrive\\Desktop\\Projects\\AI-CodeReview\\rules.md",
+  "type": "SPEC",
+  "confidence": "medium",
+  "manifest_override": false,
+  "title": "Engineering Rules & AI Boundaries",
+  "summary": "Defines engineering rules, approved tooling, error handling, reliability standards, and strict AI security boundaries for the code review pipeline.",
+  "scope": [
+    "LLM pipeline",
+    "PR review",
+    "security boundaries",
+    "approved libraries",
+    "error handling",
+    "evals"
+  ],
+  "cross_refs": [
+    "memory.md",
+    "design.md"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": "Classified as SPEC (medium confidence) because it specifies technical constraints, approved/forbidden libraries, security boundaries, and reliability/error-handling rules without ADR/PRD structure."
+}

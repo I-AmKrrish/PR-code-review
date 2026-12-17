@@ -1,0 +1,33 @@
+{
+  "source_path": "C:/Users/rabbu/OneDrive/Desktop/Projects/AI-CodeReview/architecture.md",
+  "type": "SPEC",
+  "confidence": "medium",
+  "manifest_override": false,
+  "title": "Architecture & Tech Stack",
+  "summary": "High-level system architecture, 8-step analysis pipeline, repository folder structure, and tech stack choices for the asynchronous GitHub PR review bot.",
+  "scope": [
+    "webhook ingestion",
+    "FastAPI",
+    "GitHub App",
+    "diff parsing",
+    "Ruff",
+    "Bandit",
+    "Chroma",
+    "LLM review",
+    "Pydantic",
+    "SQLite",
+    "tech stack",
+    "folder structure"
+  ],
+  "cross_refs": [
+    "prd.md",
+    "rules.md",
+    "phases.md",
+    "design.md",
+    "memory.md",
+    "review-bot/README.md"
+  ],
+  "locked": false,
+  "precedence": null,
+  "notes": "Classified as SPEC (medium confidence) because it defines system flow, webhook/schema contracts, module boundaries, and tech stack choices without formal OpenAPI/DDL tables or ADR/PRD markers."
+}
